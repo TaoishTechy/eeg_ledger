@@ -1,5 +1,9 @@
 # EEG to Holographic Ledger Pipeline
 
+---
+<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/3f00836b-454d-4ad1-8632-01e641af7b4c" />
+---
+
 Version 2.0.0. Three small Python programs that turn EEG bandpower windows into hash-only ledger entries, with falsifiers that check the pipeline itself.
 
 This is a prototype and an honest skeleton. It does not read minds, diagnose anything, or prove anything about the brain. It proves things about code: whether a flat electrode is rejected, whether mains noise is flagged, whether hashes are deterministic, whether consent is enforced, and whether a ledger body contains no raw samples.
